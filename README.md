@@ -38,7 +38,7 @@ A modern, feature-rich todo application built with React, Redux Toolkit, and Tai
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/react-todo-advanced.git
+git clone https://github.com/bugracinbat/react-todo-advanced.git
 cd react-todo-advanced
 ```
 
